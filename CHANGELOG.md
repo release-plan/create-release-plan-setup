@@ -1,5 +1,21 @@
 # Changelog
 
+## Release (2026-12-02)
+
+* create-release-plan-setup 5.4.0 (minor)
+
+#### :rocket: Enhancement
+* `create-release-plan-setup`
+  * [#306](https://github.com/release-plan/create-release-plan-setup/pull/306) Update version of release-plan/actions ([@kategengler](https://github.com/kategengler))
+  * [#305](https://github.com/release-plan/create-release-plan-setup/pull/305) Update generated workflow action pins ([@github-actions[bot]](https://github.com/apps/github-actions))
+  * [#296](https://github.com/release-plan/create-release-plan-setup/pull/296) Remove default use of pull_request_target. Make it optional by ([@kategengler](https://github.com/kategengler))
+  * [#294](https://github.com/release-plan/create-release-plan-setup/pull/294) Add a top-level permissions block to the plan-release workflow ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 3
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+- GitHub Actions [Bot] ([@github-actions](https://github.com/apps/github-actions))
+- Katie Gengler ([@kategengler](https://github.com/kategengler))
+
 ## Release (2026-04-09)
 
 * create-release-plan-setup 5.3.0 (minor)
