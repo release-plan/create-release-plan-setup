@@ -2,8 +2,8 @@
   "solution": {
     "create-release-plan-setup": {
       "impact": "minor",
-      "oldVersion": "5.2.0",
-      "newVersion": "5.3.0",
+      "oldVersion": "5.3.0",
+      "newVersion": "5.4.0",
       "tagName": "latest",
       "constraints": [
         {
@@ -14,5 +14,5 @@
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2026-04-09)\n\n* create-release-plan-setup 5.3.0 (minor)\n\n#### :rocket: Enhancement\n* `create-release-plan-setup`\n  * [#270](https://github.com/release-plan/create-release-plan-setup/pull/270) update node and stop updating npm in publish.yml ([@mansona](https://github.com/mansona))\n  * [#268](https://github.com/release-plan/create-release-plan-setup/pull/268) update release-plan to v0.18 ([@mansona](https://github.com/mansona))\n  * [#267](https://github.com/release-plan/create-release-plan-setup/pull/267) update pnpm/action-setup to v5 ([@mansona](https://github.com/mansona))\n\n#### Committers: 1\n- Chris Manson ([@mansona](https://github.com/mansona))\n"
+  "description": "## Release (2026-12-02)\n\n* create-release-plan-setup 5.4.0 (minor)\n\n#### :rocket: Enhancement\n* `create-release-plan-setup`\n  * [#306](https://github.com/release-plan/create-release-plan-setup/pull/306) Update version of release-plan/actions ([@kategengler](https://github.com/kategengler))\n  * [#305](https://github.com/release-plan/create-release-plan-setup/pull/305) Update generated workflow action pins ([@github-actions[bot]](https://github.com/apps/github-actions))\n  * [#296](https://github.com/release-plan/create-release-plan-setup/pull/296) Remove default use of pull_request_target. Make it optional by ([@kategengler](https://github.com/kategengler))\n  * [#294](https://github.com/release-plan/create-release-plan-setup/pull/294) Add a top-level permissions block to the plan-release workflow ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n\n#### Committers: 3\n- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n- GitHub Actions [Bot] ([@github-actions](https://github.com/apps/github-actions))\n- Katie Gengler ([@kategengler](https://github.com/kategengler))\n"
 }
