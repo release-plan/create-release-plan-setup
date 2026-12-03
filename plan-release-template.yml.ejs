@@ -53,6 +53,7 @@ jobs:
 
       - uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         name: Create Prepare Release PR
+        if: steps.explanation.outputs.new-version != '' && steps.explanation.outputs.new-version != 'vnull'
         with:
           commit-message: "Prepare Release ${{ steps.explanation.outputs.new-version}} using 'release-plan'"
           labels: "internal"
