@@ -35,7 +35,7 @@
   "devDependencies": {
     "@eslint/js": "^9.39.2",
     "eslint": "^9.39.2",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-n": "^17.24.0",
     "eslint-plugin-prettier": "^5.5.7",
     "fixturify-project": "^7.1.3",
