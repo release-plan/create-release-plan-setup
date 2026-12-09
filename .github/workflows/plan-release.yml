@@ -43,7 +43,7 @@ jobs:
       pull-requests: write
     if: needs.should-run-release-plan-prepare.outputs.should-prepare == 'true'
     steps:
-      - uses: release-plan/actions/prepare@ed561973c19bde2b2715c2f69c0d764724ad4616 # v1.1.1
+      - uses: release-plan/actions/prepare@5f5d3e0a4381cd038aada3eb1caf78cbb9170553 # v1.2.0
         name: Run release-plan prepare
         with:
           ref: 'main'
