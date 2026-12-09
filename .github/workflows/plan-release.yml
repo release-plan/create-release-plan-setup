@@ -27,7 +27,7 @@ jobs:
     outputs:
       should-prepare: ${{ steps.should-prepare.outputs.should-prepare }}
     steps:
-      - uses: release-plan/actions/should-prepare-release@ed561973c19bde2b2715c2f69c0d764724ad4616 # v1.1.1
+      - uses: release-plan/actions/should-prepare-release@5f5d3e0a4381cd038aada3eb1caf78cbb9170553 # v1.2.0
         with:
           ref: 'main'
         id: should-prepare
